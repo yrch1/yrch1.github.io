@@ -6,7 +6,7 @@
 
 Solutions Architect and Technical Lead with 15+ years delivering scalable, secure, and high-performance platforms in fintech and banking environments.
 
-Currently at KnowMadMood, leading platform transformation assessments (AS-IS/TO-BE), pre-sales engagements, and engineering platform strategy for banking clients. Specialized in platform decomposition, integration platforms, and journey-to-cloud initiatives.
+At knowmad mood, I work on technical pre-sales, AS-IS/TO-BE assessments, platform modernization and integration architecture across banking, consumer finance, education and publishing, and civil engineering. I use AI agents for code and architecture analysis, technical deliverables, estimation and adversarial reviews, with human validation.
 
 Strong technical background in Java microservices, cloud-native and event-driven architectures, with direct experience in technical team leadership and architecture decision-making on mission-critical projects.
 
@@ -21,7 +21,7 @@ Technical Team Leadership, Engineering Management, Mentoring & Coaching, Pre-Sal
 Java (11/17), Python, C#, Spring Boot, Micronaut, React (basic), JPA, Hibernate
 
 **Architecture & Methodologies:**
-Microservices, Event-Driven Systems (Kafka), RESTful APIs, OpenAPI, Domain-Driven Design (DDD), TDD, BDD, Clean Architecture, Design Patterns, Platform Transformation (AS-IS/TO-BE)
+Microservices, Event-Driven Systems (Kafka), RESTful APIs, OpenAPI, Domain-Driven Design (DDD), TDD, BDD, Clean Architecture, Design Patterns, Platform Transformation (AS-IS/TO-BE), AI-Augmented Software Engineering, AI Agents for Software Engineering
 
 **Cloud & Infrastructure:**
 AWS, Azure, Kubernetes, Docker, Docker Compose, CI/CD (Maven, Gradle, Jenkins, GitHub Actions), Observability (Elastic, SonarQube, Logging/Tracing)
@@ -34,14 +34,14 @@ OAuth 2.0, JWT, Okta, Secure SDLC, PCI DSS, GDPR
 
 ## Experience
 
-### Solutions Architect at KnowMadMood
+### Solutions Architect at knowmad mood
 *February 2026 – Present*
 
-- Leading solution architecture and pre-sales engagements for banking clients
-- Conducting AS-IS / TO-BE assessments for platform transformation programs
-- Designing engineering platforms, integration platforms, and journey-to-cloud strategies
-- Supporting international expansion assessments and lifecycle platform transformation initiatives
-- Engaging with high-level technical and business stakeholders to align solutions with business goals
+- Banking platform assessment: discovery, AS-IS analysis and TO-BE evolution scenarios
+- Consumer finance RFP: technical proposal, effort estimation and presentation and defense before the client
+- Azure integration architecture for education and publishing: API governance, contracts and observability
+- Target architecture and modernization planning for civil engineering: identity and access, MVP and API-first POC support
+- AI agents for analysis and deliverables, AI-assisted estimation scenarios, adversarial reviews with human validation, and internal AI training (speaker in two editions)
 
 ### Tech Lead – Java Microservices | CaixaBank Tech at Globant
 *November 2024 – January 2026*
