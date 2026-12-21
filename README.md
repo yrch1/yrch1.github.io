@@ -6,7 +6,9 @@
 
 Solutions Architect and Technical Lead with 15+ years delivering scalable, secure, and high-performance platforms in fintech and banking environments.
 
-At knowmad mood, I work on technical pre-sales, AS-IS/TO-BE assessments, platform modernization and integration architecture across banking, consumer finance, education and publishing, and civil engineering. I use AI agents for code and architecture analysis, technical deliverables, estimation and adversarial reviews, with human validation.
+My background includes technical client management and executive reporting. As CIO, I oversaw development, infrastructure and operations and reported directly to the CEO weekly in the IT and executive leadership committees. At Globant, I provided technical reporting to the client and liaised with its architecture committee.
+
+At knowmad mood, I work with clients on technical pre-sales, AS-IS/TO-BE assessments, platform modernization and integration architecture across banking, consumer finance, education and publishing, and civil engineering. I use AI agents for code and architecture analysis, technical deliverables, estimation and adversarial reviews, with human validation.
 
 Strong technical background in Java microservices, cloud-native and event-driven architectures, with direct experience in technical team leadership and architecture decision-making on mission-critical projects.
 
@@ -15,7 +17,7 @@ Deep expertise in API-first design, security (OAuth2, JWT, Okta), CI/CD, observa
 ## Specialties and Skills
 
 **Leadership & Pre-Sales:**
-Technical Team Leadership, Engineering Management, Mentoring & Coaching, Pre-Sales & Solution Design, Stakeholder Management, Agile (Scrum/Kanban), Cross-Functional Collaboration, Technical Decision-Making
+Technical Team Leadership, Engineering Management, Mentoring & Coaching, Pre-Sales & Solution Design, Stakeholder Management, Agile (Scrum/Kanban), Cross-Functional Collaboration, Technical Decision-Making, Technical Client Management, Executive Communication, Executive Reporting
 
 **Programming & Frameworks:**
 Java (11/17), Python, C#, Spring Boot, Micronaut, React (basic), JPA, Hibernate
@@ -37,7 +39,7 @@ OAuth 2.0, JWT, Okta, Secure SDLC, PCI DSS, GDPR
 ### Solutions Architect at knowmad mood
 *February 2026 – Present*
 
-- Banking platform assessment: discovery, AS-IS analysis and TO-BE evolution scenarios
+- Banking platform assessment: discovery, AS-IS analysis, interim technical report and TO-BE evolution scenarios
 - Consumer finance RFP: technical proposal, effort estimation and presentation and defense before the client
 - Azure integration architecture for education and publishing: API governance, contracts and observability
 - Target architecture and modernization planning for civil engineering: identity and access, MVP and API-first POC support
@@ -51,6 +53,7 @@ OAuth 2.0, JWT, Okta, Secure SDLC, PCI DSS, GDPR
 - Led a team of six developers (senior and junior profiles)
 - Tech stack: Java 11, Spring Boot, OpenAPI, React, Absis framework
 - End-to-end technical leadership: proposals, estimations, architectural decisions, mentoring, stakeholder alignment
+- Technical reporting to the client and liaison with its architecture committee
 
 ### Senior Software Developer at Swiss Re
 *June 2023 – November 2024*
@@ -87,7 +90,7 @@ Infrastructures and Operations, seeking a seamless work between them in the tech
 company is involved.
 
 #### Responsibilities:
-- Member of C-Suit Board
+- Member of the executive leadership team, reporting directly to the CEO weekly in the IT and executive leadership committees
 - Development team management, leading Java and .Net projects
 - Direct and organise IT-related projects
 - Collaborate with other professionals to determine functional and non-functional requirements for new software
